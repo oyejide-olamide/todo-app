@@ -1,0 +1,63 @@
+body{
+    background-color:rgb(8, 4, 34) ;
+    overflow-x: hidden;
+}
+.background-image{
+   position: relative;
+}
+.background-color{
+    margin-top: -7px;
+    position: relative;
+}
+.image img{
+   margin-right: 20px;
+   width: 100%;
+   margin-left: -30px;
+}
+.todo{
+    position:absolute;
+    top: 30px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    right: 50rem;
+}
+
+/* List */
+
+.child-div{
+    background-color:rgb(37, 31, 61) ;
+    width: 500px;
+    margin: auto;
+    height: 400px;
+    position: absolute;
+    z-index: 5px;
+    margin-top: -80px;
+    right: 25rem;
+   
+}
+.top-text{
+    position: absolute;
+    z-index: 5px;
+    top: 150px;
+    right: 25rem;
+    width: 500px;
+}
+.top-text input{
+    width: 475px;
+    padding: 12px;
+    background-color:rgb(37, 31, 61) ;
+    border: none;
+    outline: none;
+    color: white;
+}
+.form input{
+    padding: 12px;
+    margin: 20px;
+    width: 400px;
+    background-color: rgb(37, 31, 61) ;
+    border: none;
+    outline: none;
+    color: white;
+}
+
